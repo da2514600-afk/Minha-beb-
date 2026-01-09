@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Minha Princesa ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Playfair+Display&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #0b0b0b, #1a0f14);
+      color: #f5f5f5;
+      font-family: 'Playfair Display', serif;
+      overflow-x: hidden;
+    }
+
+    /* ANIMAÇÕES */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 rgba(193,18,31,0.7); }
+      50% { box-shadow: 0 0 22px rgba(193,18,31,1); }
+      100% { box-shadow: 0 0 0 rgba(193,18,31,0.7); }
+    }
+
+    header, section, footer {
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom: 1px solid #3a3a3a;
+    }
+
+    header h1 {
+      font-family: 'Cinzel', serif;
+      color: #c1121f;
+      letter-spacing: 3px;
+      font-size: 36px;
+    }
+
+    section {
+      padding: 40px 25px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .diario {
+      background: rgba(255,255,255,0.04);
+      border-left: 4px solid #c1121f;
+      padding: 25px;
+      margin-bottom: 40px;
+      border-radius: 6px;
+    }
+
+    .musica {
+      font-style: italic;
+      color: #f1c27d;
+      margin: 22px 0;
+      animation: fadeUp 1.5s ease;
+    }
+
+    .naruto {
+      text-align: center;
+      font-size: 18px;
+      margin-top: 40px;
+      color: #ffb703;
+    }
+
+    .botoes {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    button {
+      background: #c1121f;
+      color: #fff;
+      border: none;
+      padding: 14px 22px;
+      margin: 10px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      animation: pulse 2.5s infinite;
+    }
+
+    button:hover {
+      background: #ff4d5a;
+      transform: scale(1.08);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+      color: #aaa;
+      line-height: 1.7;
+    }
+  </style>
+
+  <script>
+    function mostrarMensagem(texto) {
+      alert(texto);
+    }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <h1>Minha Princesa</h1>
+  <p>Um amor entre rock, nostalgia e eternidade</p>
+</header>
+
+<section class="diario">
+  <h2>📖 Diário</h2>
+  <p>
+    Meu amor,<br><br>
+    Você é delicada como pétalas ao vento,
+    intensa como um solo de guitarra,
+    e forte como quem nunca desiste de amar.<br><br>
+    Você é o meu lugar.
+  </p>
+</section>
+
+<section>
+  <h2>🎶 Leandro & Leonardo</h2>
+
+  <div class="musica">
+    “Ainda ontem chorei de saudade,
+    lembrando dos momentos que vivi com você…”
+  </div>
+
+  <div class="musica">
+    “Não aprendi dizer adeus,
+    porque meu coração é seu…”
+  </div>
+
+  <div class="musica">
+    “Eu juro que jamais amei alguém assim,
+    como eu amo você…”
+  </div>
+</section>
+
+<section class="naruto">
+  <p>
+    Se amar fosse um caminho difícil,<br>
+    eu pisaria em cada pedra por você.<br><br>
+    Porque quem ama de verdade,<br>
+    nunca desiste da própria história.
+  </p>
+</section>
+
+<section class="botoes">
+  <h2>💗 Aperta sem medo</h2>
+
+  <button onclick="mostrarMensagem('Eu te amo mais do que qualquer música consegue explicar 🥺❤️')">
+    💌 Sente meu amor
+  </button>
+
+  <button onclick="mostrarMensagem('Você é minha escolha hoje e sempre, minha princesa 👑')">
+    👑 Minha princesa
+  </button>
+
+  <button onclick="mostrarMensagem('Meu coração é seu, sem condições, sem fim 🤍')">
+    🤍 Meu coração
+  </button>
+</section>
+
+<footer>
+  Esse site é só pra você<br>
+  <strong>Isabelly de Jesus Garcês Carvalho</strong><br><br>
+  Feito com todo amor do mundo por Diogo ❤️
+</footer>
+
+</body>
+</html>
